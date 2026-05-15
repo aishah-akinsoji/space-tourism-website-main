@@ -1,27 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Space tourism website</title>
-</head>
-<body>
-
-  00 Home
-  01 Destination
-  02 Crew
-  03 Technology
-
-  02 Meet your crew
-
-  Flight Engineer
-  Anousheh Ansari
-
-  Anousheh Ansari is an Iranian American engineer and co-founder of Prodea Systems. 
-  Ansari was the fourth self-funded space tourist, the first self-funded woman to 
-  fly to the ISS, and the first Iranian in space. 
-</body>
+<html>
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css"/>
+    <title>Space tourism website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bellefair&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="crew text-white">
+    <header>
+      <div class="flex items-center ml-auto justify-between">
+        <div class="flex items-center logo-container">
+          <div class="logo">
+            <img src="assets/shared/logo.svg"/>
+          </div>
+          <div class="hr"></div>
+        </div>
+        <nav class="flex items-center justify-end">
+          <ul class="flex justify-between uppercase">
+            <li class="nav-list py-10"><a href="index.html"><strong>00</strong> home</a></li>
+            <li class="nav-list py-10"><a href="destination-moon.html"><strong>01</strong> destination</a></li>
+            <li class="nav-list active-page py-10"><a href="crew-commander.html"><strong>02</strong> crew</a></li>
+            <li class="nav-list py-10"><a href="technology-vehicle.html"><strong>03</strong> technology</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="crew-main container mx-auto h-screen px-12">
+      <h5 class="uppercase dest-h5"><span class="dest-no font-bold">02</span> MEET YOUR CREW</h5>
+      <div class=" grid grid-cols-2 justify-center items-center h-full">
+        <section class="desc flex flex-col gap-12">
+          <h6 class="crew-h6 uppercase">flight engineer</h6>
+          <h2 class="crew-name uppercase">Anousheh Ansari</h2 class="crew-name">
+          <p class="text">
+            Anousheh Ansari is an Iranian American engineer and co-founder of Prodea Systems. Ansari was the fourth self-funded space tourist, the first self-funded woman to fly to the ISS, and the first Iranian in space.  
+          </p>
+          <div class="flex gap-6 uppercase dest-list">
+            <a class="crew-btn" href="crew-commander.html"></a>
+            <a class="crew-btn" href="crew-specialist.html"></a>
+            <a class="crew-btn" href="crew-pilot.html"></a>
+            <a class="crew-btn active-crew-page" href="crew-engineer.html"></a>
+          </div>
+        </section>
+        <section class="explore flex items-center justify-end">
+          <div>
+            <img src="assets/crew/image-anousheh-ansari.png"/>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
 </html>

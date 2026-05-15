@@ -1,16 +1,351 @@
-body{
+.home{
     background-image: url(assets/home/background-home-desktop.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    height: 200vh;
+}
+.destination{
+    background-image: url(assets/destination/background-destination-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.crew{
+    background-image: url(assets/crew/background-crew-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.tech{
+    background-image: url(assets/technology/background-technology-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.logo img{
+    width: 100%;
+}
+
+.logo-container{
+    padding-left: 64px;
+}
+
+.hr{
+    height: 1px;
+    background-color: #979797;
+    max-width: 950px;
+    position: absolute;
+    z-index: 1;
+    right: 35%;
+    width: 100%
+}
+nav{
+    background-color: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(4px);
+    padding-left: 64px;
+    padding-right: 64px;
+    max-width: 736px;
+    width: 100%;
+}
+nav ul{
+    gap: 48px;
+    font-size: 16px;
+    line-height: 19.2%;
+    letter-spacing: 2px;
+    font-family: "Barlow Condensed", sans-serif;
+}
+.active-page{
+    border-bottom: 3px solid white !important;
+}
+.desc-h6{
+    font-size: 28px !important;
+    line-height: 33.6% !important;
+    letter-spacing: 4px !important;
+    color: #D0D6F9;
+}
+h1{
+    font-family: "Bellefair", serif !important;
+    font-size: 144px !important;
+    line-height: 171.9% !important;
+    letter-spacing: 0px !important;
+}
+.text{
+    font-size: 18px !important;
+    font-family: "Barlow", sans-serif !important;
+    line-height: 180% !important;
+    letter-spacing: 0px !important;
+    color: #D0D6F9;
+}
+.explore-div div{
+    font-family: "Bellefair", serif;
+    font-size: 32px;
+    line-height: 36.7%;
+    letter-spacing: 0px;
+    width: 272px;
+    height: 272px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+.explore-div{
+    padding: 88px;
+    background-color: transparent;
+    border-radius: 50%;
+    color: #0b0d17;
+    cursor: pointer;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+.explore-div:hover{
+    background-color: rgba(255, 255, 255, 0.14);
+    color: rgba(11, 13, 23, 0.5);
+}
+.nav-list{
+    border-bottom: 3px solid transparent;
+    transition: border-bottom 0.5s;
+    cursor: pointer;
+}
+
+.nav-list:hover, .dest-list li:hover{
+    border-bottom: 3px solid rgba(255, 255, 255, 0.5);
+    color: white;
+}
+.dest-h5{
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 28px;
+    line-height: 33.6%;
+    letter-spacing: 4px;
+}
+.dest-no{
+    color: rgba(255, 255, 255, 0.25);
+}
+.dest-main{
+    gap: 24px;
+}
+.dest-list{
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 16px;
+    line-height: 19.2%;
+    letter-spacing: 2px;
+}
+
+.dest-list li{
+    cursor: pointer;
+    color: #D0D6F9;
+    border-bottom: 3px solid transparent;
+    transition: border-bottom 0.5s, color 0.5s;
+}
+.active-dest-page{
+    border-bottom: 3px solid white !important;
+    color: white !important;
+}
+hr{
+    border-top: none;
+    border-bottom: 1px solid #979797;
+}
+.dest-desc{
+    gap: 40px
+}
+.dest-stat{
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 14px;
+    line-height: 16.8%;
+    letter-spacing: 2px;
+    color: #D0D6F9;
+}
+.dest-stat-value{
+    font-family: "Bellefair", serif;
+    font-size: 28px;
+    line-height: 32.1%;
+    letter-spacing: 0px;
+}
+.crew-h6{
+    font-family: "Bellefair", serif;
+    font-size: 32px;
+    line-height: 36.7%;
+    letter-spacing: 0px;
+    color: rgba(255, 255, 255, 0.504);
+}
+.crew-name{
+    font-family: "Bellefair", serif;
+    font-size: 56px;
+    line-height: 64.2%;
+    letter-spacing: 0px;
+}
+.crew-btn{
+    width: 15px;
+    height: 15px;
+    background-color: #979797;
+    border-radius: 50%;
+}
+.crew-btn:hover{
+    background-color: rgba(151, 151, 151, 0.501);
+}
+.active-crew-page{
+    background-color: white;
+}
+.tech-btn{
+    gap: 32px;
+}
+.tech-btn div{
+    width: 80px;
+    height: 80px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+    font-family: "Bellefair", serif;
+    font-size: 32px;
+    line-height: 36.7%;
+    letter-spacing: 0px;
+    transition: border 0.5s;
+    cursor: pointer;
+}
+.active-tech-page{
+    background-color: white;
+    color: #0b0d17;
+}
+.tech-desc{
+    gap: 36px;
+}
+.tech-btn div:hover{
+    border: 2px solid white;
+}
+.bars{
+    display: none;
+}
+.responsive-nav{
+    display: none;
+}
+/*Tablet view*/
+@media screen and (max-width: 993px) {
+    .hr{
+        display: none;
+    }
+    .home-main{
+        flex-direction: column;
+    }
+    .home-main .desc{
+        text-align: center;
+        margin-top: 200px;
+    }
+    .home{
+        background-image: url(assets/home/background-home-tablet.jpg);
+    }
+    .dest-main > div{
+        flex-direction: column;
+    }
+    .destination{
+        background-image: url(assets/destination/background-destination-tablet.jpg);
+    }
+    .crew{
+        background-image: url(assets/crew/background-crew-tablet.jpg);
+    }
+    .technology{
+        background-image: url(assets/technology/background-technology-tablet.jpg);
+    }
+    .dest-desc{
+        text-align: center;
+    }
+    .dest-list{
+        justify-content: center;
+    }
+    .crew-main > div, .tech-main > div{
+        flex-direction: column;
+    }
+    .tech-main{
+        padding: 0;
+    }
+    .desc{
+        text-align: center;
+    }
+    .tech-image{
+        order: 1;
+        width: 100%;
+    }
+    .tech-desc{
+        order: 2;
+        flex-direction: column;
+        text-align: center;
+    }
+    .tech-image img{
+        visibility: hidden;
+        width: 100%;
+    }
+    .tech-image div{
+        background-image: url(assets/technology/image-launch-vehicle-landscape.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        width: 100%;
+    }
+    .tech-btn{
+        flex-direction: row !important;
+    }
+}
+/*Mobile view*/
+@media screen and (max-width: 768px){
+    .home{
+        background-image: url(assets/home/background-home-mobile.jpg);
+    }
+    .bars{
+        display: block;
+        margin-right: 60px;
+    }
+    nav{
+        display: none !important;
+    }
+    .responsive-nav{
+        flex-direction: column;
+        position: absolute;
+        background-color: rgba(11, 13, 23, 0.15);
+        height: 100vh;
+        right: 0;
+        top: 0;
+        backdrop-filter: blur(80px);
+        padding-left: 32px;
+        width: 254px;
+        gap: 48px;
+    }
+    .destination{
+        background-image: url(assets/destination/background-destination-mobile.jpg);
+    }
+    .dest-h5{
+        text-align: center;
+    }
+    .technology{
+        background-image: url(assets/technology/background-technology-mobile.jpg);
+    }
+    .close{
+        align-self: end;
+        padding: 32px 32px 32px 0;
+    }
+    .responsive-nav-list{
+        border-right: 5px solid transparent;
+        transition: border-bottom 0.5s;
+        cursor: pointer;
+    }
+    .responsive-nav-list:hover{
+        border-right: 5px solid rgba(255, 255, 255, 0.5);
+        color: white;
+    }
+    .responsive-active-page{
+        border-right: 5px solid white;
+    }
+}
+/*body{
+    background-image: url(assets/home/background-home-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    padding: 0;
 }
 header{
     font-family: "Barlow Condensed", sans-serif;
     position: fixed;
     width: 100%;
+    padding: 40px;
 }
 nav{
-    background-color: rgba(255, 255, 255, 0.14);
+    background-color: ;
     backdrop-filter: blur(4px);
     padding-left: 120px;
     padding-right: 64px;
@@ -24,6 +359,62 @@ nav ul{
 }
 .hr{
     height: 2px;
-    width: 500px;
+    width: 100%;
+    max-width: 560px;
     background-color: rgba(255, 255, 255, 0.14);
+    position: absolute;
+    z-index: 1;
+    right: 44%;
 }
+h6{
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 28px !important;
+    color: #d0d6f9;
+}
+main{
+    margin: auto;
+    gap: auto;
+}
+.nav-list{
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: border-bottom 0.4s ease-in-out;
+}
+.nav-list:hover{
+    border-bottom: 3px solid rgba(255, 255, 255, 0.5);
+}
+p{
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 18px !important;
+    color: #d0d6f9;
+}
+h1{
+    font-family: "Bellefair", serif;
+    font-weight: 400;
+    color: white;
+    font-size: 144px !important;
+    padding: 0;
+    margin: 0;
+}
+.explore-div{
+    padding: 70px;
+    background-color: transparent;
+    border-radius: 50%;
+    transition: background-color 0.6s ease-in-out;
+    cursor: pointer;
+}
+.explore-div:hover{
+    background-color:rgba(255, 255, 255, 0.14);
+    border-radius: 50%;
+    align-content: center;
+    color: rgba(0, 0, 0, 0.436)
+}
+.explore-div > div{
+    width: 252px;
+    height: 252px;
+    background-color: white;
+    text-align: center;
+    border-radius: 50%;
+    font-family: "Bellefair", serif;
+    font-size: 32px;
+}*/

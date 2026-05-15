@@ -1,37 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Space tourism website</title>
-</head>
-<body>
-
-  00 Home
-  01 Destination
-  02 Crew
-  03 Technology
-
-  01 Pick your destination
-
-  Moon
-  Mars
-  Europa
-  Titan
-
-  Moon
-
-  See our planet as you’ve never seen it before. A perfect relaxing trip away to help 
-  regain perspective and come back refreshed. While you’re there, take in some history 
-  by visiting the Luna 2 and Apollo 11 landing sites.
-
-  Avg. distance
-  384,400 km
-
-  Est. travel time
-  3 days
-</body>
+<html>
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css"/>
+    <title>Space tourism website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bellefair&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="destination text-white">
+    <header>
+      <div class="flex items-center ml-auto justify-between">
+        <div class="flex items-center logo-container">
+          <div class="logo">
+            <img src="assets/shared/logo.svg"/>
+          </div>
+          <div class="hr"></div>
+        </div>
+        <div>
+          <nav class="flex items-center justify-end">
+            <ul class="flex justify-between uppercase">
+              <li class="nav-list py-10"><a href="index.html"><strong>00</strong> home</a></li>
+              <li class="nav-list active-page py-10"><a href="destination-moon.html"><strong>01</strong> destination</a></li>
+              <li class="nav-list py-10"><a href="crew-commander.html"><strong>02</strong> crew</a></li>
+              <li class="nav-list py-10"><a href="technology-vehicle.html"><strong>03</strong> technology</a></li>
+            </ul>
+          </nav>
+          <img class="bars" src="assets/shared/icon-hamburger.svg"/>
+        </div>
+      </div>
+      <div class="responsive-nav">
+        <img class="close" src="assets/shared/icon-close.svg"/>
+        <ul class="flex justify-between flex-col uppercase gap-14">
+          <li class="responsive-nav-list responsive-active-page py-0"><a href="index.html"><strong>00</strong> home</a></li>
+          <li class="responsive-nav-list py-0"><a href="destination-moon.html"><strong>01</strong> destination</a></li>
+          <li class="responsive-nav-list py-0"><a href="crew-commander.html"><strong>02</strong> crew</a></li>
+          <li class="responsive-nav-list py-0"><a href="technology-vehicle.html"><strong>03</strong> technology</a></li>
+        </ul>
+      </div>
+    </header>
+    <main class="dest-main container flex flex-col mx-auto">
+      <h5 class="uppercase dest-h5"><span class="dest-no font-bold">01</span> pick your destination</h5>
+      <div class="flex m-auto justify-center items-center h-full">
+        <section class="flex-1">
+          <img src="assets/destination/image-moon.png"/>
+        </section>
+        <section class="flex flex-col dest-desc flex-1">
+          <ul class="flex gap-6 uppercase dest-list">
+            <li class="active-dest-page py-5"><a href="destination-moon.html">Moon</a></li>
+            <li class="py-5"><a href="destination-mars.html">mars</a></li>
+            <li class="py-5"><a href="destination-europa.html">europa</a></li>
+            <li class="py-5"><a href="destination-titan.html">titan</a></li>
+          </ul>
+          <div>
+            <h1>MOON</h1>
+            <p class="text">See our planet as you’ve never seen it before. A perfect relaxing trip away to help regain perspective and come back refreshed. While you’re there, take in some history by visiting the Luna 2 and Apollo 11 landing sites.</p>
+          </div>
+          <hr/>
+          <div class="grid grid-cols-2">
+            <div class="flex flex-col gap-8">
+              <span class="dest-stat">AVG. DISTANCE</span>
+              <h6 class="dest-stat-value">384,400 KM</h6>
+            </div>
+            <div class="flex flex-col gap-8">
+              <span class="dest-stat">EST. TRAVEL TIME</span>
+              <h6 class="dest-stat-value">3 DAYS</h6>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
 </html>
